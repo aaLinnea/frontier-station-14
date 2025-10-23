@@ -732,6 +732,19 @@
   - type: Sealable
 
 - type: entity
+  parent: DrinkWaterBottleFull
+  id: DrinkWaterBottleEmpty
+  name: bottle
+  description: Simple clean water of unknown origin. You think that maybe you dont want to know it.
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        MaxVol: 30
+  - type: Label
+    currentLabel:
+
+- type: entity
   parent: [DrinkBottleVisualsAll, DrinkBottleGlassSmallBaseFull]
   id: DrinkBeerBottleFull
   name: beer bottle # beer it is. coffee. beer? coff-ee? be-er? c-o... b-e

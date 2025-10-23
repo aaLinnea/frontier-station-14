@@ -147,6 +147,13 @@
     Wood: 25
 
 - type: latheRecipe
+  id: DrinkWaterBottleEmpty
+  result: DrinkWaterBottleEmpty
+  parent: BaseServiceItemsRecipe
+  materials:
+    Plastic: 100
+
+- type: latheRecipe
   id: DrinkWaterCup
   result: DrinkWaterCup
   completetime: 0.5
